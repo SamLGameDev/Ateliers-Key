@@ -6,7 +6,6 @@
 #include "GameFramework/Character.h"
 #include "Hacks/HackEffect.h"
 #include "Ability.h"
-#include "DiscordLocalPlayerSubsystem.h"
 #include "BP_Player.generated.h"
 
 class UInputMappingContext;
